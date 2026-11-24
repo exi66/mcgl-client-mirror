@@ -1,5 +1,5 @@
 e91081f7b57d92a4f7747af41bfb6d13  ./Minecraft.jar
-92b31733bfb564ea4b57248fa0c5622b  ./version.md5
+bc6bf250d33a4d351eda5b3766970ec1  ./version.md5
 98bd0e0359aac0eeae8ca703f0bcc574  ./resources/sound/step/grass1.ogg
 0efdd06219119dbab7e9c30b3be30a42  ./resources/sound/step/wood3.ogg
 644465befd41420e4b869d49558d271a  ./resources/sound/step/gravel4.ogg
@@ -766,7 +766,7 @@ b04d0d52d7340cf7d465e3368a746252  ./bin/lib/libnixspecific64.dylib
 567c3e80b11028402b66c51abf642c81  ./bin/lib/libnixspecific64.so
 76650ecbb03c9caee1f7eec09223f948  ./bin/lib/valuelib32.dll
 089104cb90d8b4e1aa00b1f5faef0742  ./bin/gson-2.8.5.jar
-cbe977649e2622d7033da0428f325dd1  ./bin/mcgl.jar
+cac26de95fb759ee2fea95343e65d0f8  ./bin/mcgl.jar
 e7776f2b03a4c62d691a90d3c68c93c0  ./bin/httpcore-4.4.4.jar
 e0a45df625cb96b69505e59bb25a0189  ./bin/httpclient-4.5.2.jar
 6ac4d72d11a0e6a99d600c6bc62d4c57  ./bin/media/xml/accessories.xml
@@ -983,7 +983,7 @@ e0cbcf11babe42505691d94edcdfd9d3  ./bin/media/graph/item/hd/items2.png
 326269641bb32e9cb0f7f2828b56f9d1  ./bin/media/graph/item/hd/sign.png
 b28535acf820d65b3e2dc36b7e48d1f6  ./bin/media/graph/item/hd/cart.png
 afc0e5397f213503b977e687055fd384  ./bin/media/graph/item/hd/items4.png
-c96949d15387d67eaa5ffaea7edc4e52  ./bin/media/graph/item/keys.png
+720bab2ab2f7bc9e6fceb1d7c61a3e38  ./bin/media/graph/item/keys.png
 b070ad97a00ee047cdb292d3e7babd25  ./bin/media/graph/item/cinema6.png
 6e22b2747d73c0e23bb70877dd378e30  ./bin/media/graph/item/cinema7.png
 1198c696fa8033330ea17c7f949bbad6  ./bin/media/graph/itemdata/817
@@ -1487,7 +1487,7 @@ fcc716f945a35aa08dffcb00c8295f97  ./bin/media/graph/mob/frog/frog_stay.xml
 9cbf85cdc6471ae0ca636be473d18a0f  ./bin/media/graph/mob/christmas_tree/christmas_tree.png
 81aecd129170ecea9eb316e8a4b29679  ./bin/media/graph/mob/mcgl_cloak/mcgl_cloak.xml
 549471b69a5f4920445437d30aaed8f3  ./bin/media/graph/mob/mcgl_cloak/mcgl_cloak.png
-92f427f13340427441266357ae18f4eb  ./bin/media/graph/mob/mcgl_cloak/mcgl_cloak_alt.png
+550de99a539d2d835a70f2573914e2cd  ./bin/media/graph/mob/mcgl_cloak/mcgl_cloak_alt.png
 12ce376cbc567d2f8ea9d24dee6a9767  ./bin/media/graph/mob/knight/knight.xml
 1bef9e1a56b269ddd1894115e3694959  ./bin/media/graph/mob/knight/knight_stay.xml
 b6fb5b4923324d828bc34512eb8fc8fe  ./bin/media/graph/mob/knight/knight.png
@@ -2537,7 +2537,7 @@ d3f3fa661d81832e73da01dd69cc68b8  ./bin/media/graph/bg/ny/bg2.png
 7f0f406e64d90c2e1469727d8e3580c7  ./bin/media/graph/bg/bg8.png
 b8ce8e514bc5f53e93de1b775b8de591  ./bin/media/graph/bg/bg2.png
 cfc66468a697913d641afd21eea6036a  ./bin/media/graph/bg/bg1.png
-0b8fb6109f61c1c3d823597619a1bdb4  ./bin/media/gui/keypositions
+187212f214db0c415c114869a11ae025  ./bin/media/gui/keypositions
 26c6bc5031a2109daf5e43044e053ad7  ./bin/media/gui/mapnondata.png
 d997a504be1eb96b76c44c301b3b0f82  ./bin/media/ahiteminf.ini
 b47dc68330b655d8921e134c6ce14baf  ./bin/media/struct/pent.dat
