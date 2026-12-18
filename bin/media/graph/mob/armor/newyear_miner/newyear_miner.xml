@@ -1,0 +1,1602 @@
+<?xml version="1.0" encoding="utf-8"?>
+<model name="newyear_miner" texwidth="128" texheight="128">
+    <node id="0" name="head">
+        <active type="HEAD"/>
+        <position x="0" y="1.5" z="0"/>
+        <offset x="0" y="0.25" z="0"/>
+        <scale x="0" y="0" z="0"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="8" y="8" z="8"/>
+        <unwrap mode="1">
+            <num0 x="8" y="8" transform="0"/>
+            <num1 x="24" y="8" transform="0"/>
+            <num2 x="16" y="8" transform="0"/>
+            <num3 x="16" y="0" transform="0"/>
+            <num4 x="0" y="8" transform="0"/>
+            <num5 x="8" y="0" transform="0"/>
+        </unwrap>
+        <node id="22" name="helm">
+            <position x="0" y="0.15625" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="1" y="1" z="1"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="10" y="4" z="10"/>
+            <unwrap mode="1">
+                <num0 x="74" y="10" transform="0"/>
+                <num1 x="94" y="10" transform="0"/>
+                <num2 x="84" y="10" transform="0"/>
+                <num3 x="84" y="0" transform="0"/>
+                <num4 x="64" y="10" transform="0"/>
+                <num5 x="74" y="0" transform="0"/>
+            </unwrap>
+            <node id="23" name="visor">
+                <position x="0" y="-0.1875" z="0.265625"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="0.95" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="10" y="3" z="1"/>
+                <unwrap mode="1">
+                    <num0 x="65" y="16" transform="0"/>
+                    <num1 x="76" y="16" transform="0"/>
+                    <num2 x="75" y="16" transform="0"/>
+                    <num3 x="75" y="15" transform="0"/>
+                    <num4 x="64" y="16" transform="0"/>
+                    <num5 x="65" y="15" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="26" name="helm">
+                <position x="0" y="-0.21875" z="-0.125"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="1" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="10" y="3" z="6"/>
+                <unwrap mode="1">
+                    <num0 x="100" y="6" transform="0"/>
+                    <num1 x="116" y="6" transform="0"/>
+                    <num2 x="110" y="6" transform="0"/>
+                    <num3 x="110" y="0" transform="0"/>
+                    <num4 x="94" y="6" transform="0"/>
+                    <num5 x="100" y="0" transform="0"/>
+                </unwrap>
+                <node id="57" name="ear1">
+                    <position x="0.34375" y="0.0625" z="0.125"/>
+                    <offset x="0" y="0" z="0"/>
+                    <scale x="1" y="1" z="1"/>
+                    <orientation w="1" x="0" y="0" z="0"/>
+                    <size x="2" y="3" z="3"/>
+                    <unwrap mode="1">
+                        <num0 x="67" y="22" transform="0"/>
+                        <num1 x="72" y="22" transform="0"/>
+                        <num2 x="69" y="22" transform="0"/>
+                        <num3 x="69" y="19" transform="0"/>
+                        <num4 x="64" y="22" transform="0"/>
+                        <num5 x="67" y="19" transform="0"/>
+                    </unwrap>
+                    <node id="58" name="connect">
+                        <position x="-0.34375" y="0.125" z="0"/>
+                        <offset x="0" y="0" z="0"/>
+                        <scale x="1" y="1" z="1"/>
+                        <orientation w="1" x="0" y="0" z="0"/>
+                        <size x="11" y="6" z="2"/>
+                        <unwrap mode="1">
+                            <num0 x="46" y="2" transform="0"/>
+                            <num1 x="59" y="2" transform="0"/>
+                            <num2 x="57" y="2" transform="0"/>
+                            <num3 x="57" y="0" transform="0"/>
+                            <num4 x="44" y="2" transform="0"/>
+                            <num5 x="46" y="0" transform="0"/>
+                        </unwrap>
+                    </node>
+                </node>
+                <node id="59" name="ear2">
+                    <position x="-0.34375" y="0.0625" z="0.125"/>
+                    <offset x="0" y="0" z="0"/>
+                    <scale x="-1" y="1" z="1"/>
+                    <orientation w="1" x="0" y="0" z="0"/>
+                    <size x="2" y="3" z="3"/>
+                    <unwrap mode="1">
+                        <num0 x="67" y="22" transform="0"/>
+                        <num1 x="72" y="22" transform="0"/>
+                        <num2 x="69" y="22" transform="0"/>
+                        <num3 x="69" y="19" transform="0"/>
+                        <num4 x="64" y="22" transform="0"/>
+                        <num5 x="67" y="19" transform="0"/>
+                    </unwrap>
+                </node>
+            </node>
+            <node id="61" name="mask">
+                <position x="0" y="-0.3125" z="0.28125"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="1" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="4" y="3" z="1"/>
+                <unwrap mode="1">
+                    <num0 x="46" y="10" transform="0"/>
+                    <num1 x="51" y="10" transform="0"/>
+                    <num2 x="50" y="10" transform="0"/>
+                    <num3 x="50" y="9" transform="0"/>
+                    <num4 x="45" y="10" transform="0"/>
+                    <num5 x="46" y="9" transform="0"/>
+                </unwrap>
+                <node id="65" name="resp2">
+                    <position x="0.1875" y="-0.03125" z="0.03125"/>
+                    <offset x="0" y="0" z="0"/>
+                    <scale x="-0.5" y="0.5" z="0.5"/>
+                    <orientation w="1" x="0" y="0" z="0"/>
+                    <size x="4" y="4" z="4"/>
+                    <unwrap mode="1">
+                        <num0 x="32" y="4" transform="0"/>
+                        <num1 x="40" y="4" transform="0"/>
+                        <num2 x="36" y="4" transform="0"/>
+                        <num3 x="36" y="0" transform="0"/>
+                        <num4 x="28" y="4" transform="0"/>
+                        <num5 x="32" y="0" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="64" name="resp1">
+                    <position x="-0.1875" y="-0.03125" z="0.03125"/>
+                    <offset x="0" y="0" z="0"/>
+                    <scale x="0.5" y="0.5" z="0.5"/>
+                    <orientation w="1" x="0" y="0" z="0"/>
+                    <size x="4" y="4" z="4"/>
+                    <unwrap mode="1">
+                        <num0 x="32" y="4" transform="0"/>
+                        <num1 x="40" y="4" transform="0"/>
+                        <num2 x="36" y="4" transform="0"/>
+                        <num3 x="36" y="0" transform="0"/>
+                        <num4 x="28" y="4" transform="0"/>
+                        <num5 x="32" y="0" transform="0"/>
+                    </unwrap>
+                </node>
+            </node>
+        </node>
+    </node>
+    <node id="1" name="body">
+        <active type="BODY"/>
+        <position x="0" y="1.5" z="0"/>
+        <offset x="0" y="-0.375" z="0"/>
+        <scale x="0" y="0" z="0"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="8" y="12" z="4"/>
+        <unwrap mode="1">
+            <num0 x="20" y="20" transform="0"/>
+            <num1 x="32" y="20" transform="0"/>
+            <num2 x="28" y="20" transform="0"/>
+            <num3 x="28" y="16" transform="0"/>
+            <num4 x="16" y="20" transform="0"/>
+            <num5 x="20" y="16" transform="0"/>
+        </unwrap>
+        <node id="27" name="bodyo">
+            <position x="0" y="0.375" z="0"/>
+            <offset x="0" y="-0.375" z="0"/>
+            <scale x="1" y="1.01" z="1"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="9" y="12" z="5"/>
+            <unwrap mode="1">
+                <num0 x="64" y="33" transform="0"/>
+                <num1 x="78" y="33" transform="0"/>
+                <num2 x="73" y="33" transform="0"/>
+                <num3 x="73" y="28" transform="0"/>
+                <num4 x="59" y="33" transform="0"/>
+                <num5 x="64" y="28" transform="0"/>
+            </unwrap>
+            <node id="29" name="body1">
+                <position x="0" y="0.59375" z="0"/>
+                <offset x="0" y="-0.375" z="0"/>
+                <scale x="1.1" y="1" z="1.2"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="9" y="6" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="64" y="50" transform="0"/>
+                    <num1 x="78" y="50" transform="0"/>
+                    <num2 x="73" y="50" transform="0"/>
+                    <num3 x="73" y="45" transform="0"/>
+                    <num4 x="59" y="50" transform="0"/>
+                    <num5 x="64" y="45" transform="0"/>
+                </unwrap>
+                <node id="30" name="body2">
+                    <position x="0" y="0.15625" z="0"/>
+                    <offset x="0" y="-0.375" z="0"/>
+                    <scale x="1.1" y="1" z="1.2"/>
+                    <orientation w="1" x="0" y="0" z="0"/>
+                    <size x="9" y="1" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="64" y="62" transform="0"/>
+                        <num1 x="78" y="62" transform="0"/>
+                        <num2 x="73" y="62" transform="0"/>
+                        <num3 x="73" y="57" transform="0"/>
+                        <num4 x="59" y="62" transform="0"/>
+                        <num5 x="64" y="57" transform="0"/>
+                    </unwrap>
+                    <node id="31" name="body3">
+                        <position x="0" y="0.3125" z="0"/>
+                        <offset x="0" y="-0.375" z="0"/>
+                        <scale x="1.1" y="1" z="1.2"/>
+                        <orientation w="1" x="0" y="0" z="0"/>
+                        <size x="7" y="1" z="5"/>
+                        <unwrap mode="1">
+                            <num0 x="93" y="62" transform="0"/>
+                            <num1 x="105" y="62" transform="0"/>
+                            <num2 x="100" y="62" transform="0"/>
+                            <num3 x="100" y="57" transform="0"/>
+                            <num4 x="88" y="62" transform="0"/>
+                            <num5 x="93" y="57" transform="0"/>
+                        </unwrap>
+                        <node id="32" name="body4">
+                            <position x="0" y="0.3125" z="0"/>
+                            <offset x="0" y="-0.375" z="0"/>
+                            <scale x="1.1" y="1" z="1.2"/>
+                            <orientation w="1" x="0" y="0" z="0"/>
+                            <size x="5" y="1" z="5"/>
+                            <unwrap mode="1">
+                                <num0 x="94" y="56" transform="0"/>
+                                <num1 x="104" y="56" transform="0"/>
+                                <num2 x="99" y="56" transform="0"/>
+                                <num3 x="99" y="51" transform="0"/>
+                                <num4 x="89" y="56" transform="0"/>
+                                <num5 x="94" y="51" transform="0"/>
+                            </unwrap>
+                        </node>
+                    </node>
+                </node>
+            </node>
+            <node id="33" name="fuel">
+                <position x="0" y="0.125" z="0.1875"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="1.1" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="7" y="4" z="1"/>
+                <unwrap mode="1">
+                    <num0 x="89" y="41" transform="0"/>
+                    <num1 x="97" y="41" transform="0"/>
+                    <num2 x="96" y="41" transform="0"/>
+                    <num3 x="96" y="40" transform="0"/>
+                    <num4 x="88" y="41" transform="0"/>
+                    <num5 x="89" y="40" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="68" name="mex">
+                <position x="0" y="-0.125" z="0"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="0.95" y="1" z="0.95"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="10" y="4" z="6"/>
+                <unwrap mode="1">
+                    <num0 x="64" y="69" transform="0"/>
+                    <num1 x="80" y="69" transform="0"/>
+                    <num2 x="74" y="69" transform="0"/>
+                    <num3 x="74" y="63" transform="0"/>
+                    <num4 x="58" y="69" transform="0"/>
+                    <num5 x="64" y="63" transform="0"/>
+                </unwrap>
+                <node id="69" name="mex1">
+                    <position x="0.3" y="0.09375" z="0"/>
+                    <offset x="0" y="-0.09375" z="0"/>
+                    <scale x="1" y="1" z="1"/>
+                    <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                    <size x="0" y="3" z="6"/>
+                    <unwrap mode="1">
+                        <num0 x="96" y="69" transform="0"/>
+                        <num1 x="102" y="69" transform="0"/>
+                        <num2 x="96" y="69" transform="0"/>
+                        <num3 x="96" y="63" transform="0"/>
+                        <num4 x="90" y="69" transform="0"/>
+                        <num5 x="96" y="63" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="70" name="mex2">
+                    <position x="-0.3" y="0.09375" z="0"/>
+                    <offset x="0" y="-0.09375" z="0"/>
+                    <scale x="-1" y="1" z="1"/>
+                    <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                    <size x="0" y="3" z="6"/>
+                    <unwrap mode="1">
+                        <num0 x="96" y="69" transform="0"/>
+                        <num1 x="102" y="69" transform="0"/>
+                        <num2 x="96" y="69" transform="0"/>
+                        <num3 x="96" y="63" transform="0"/>
+                        <num4 x="90" y="69" transform="0"/>
+                        <num5 x="96" y="63" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="71" name="mex3">
+                    <position x="0" y="-0.03125" z="0.1875"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-1.06819" y="1" z="1"/>
+                    <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="90" y="72" transform="0"/>
+                        <num1 x="95" y="72" transform="0"/>
+                        <num2 x="95" y="72" transform="0"/>
+                        <num3 x="95" y="72" transform="0"/>
+                        <num4 x="90" y="72" transform="0"/>
+                        <num5 x="90" y="72" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="73" name="mex4">
+                    <position x="0" y="0.03125" z="0.18125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-1.089841" y="1" z="1"/>
+                    <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                    <size x="7" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="90" y="74" transform="0"/>
+                        <num1 x="97" y="74" transform="0"/>
+                        <num2 x="97" y="74" transform="0"/>
+                        <num3 x="97" y="74" transform="0"/>
+                        <num4 x="90" y="74" transform="0"/>
+                        <num5 x="90" y="74" transform="0"/>
+                    </unwrap>
+                </node>
+            </node>
+            <node id="179" name="Block5">
+                <position x="-0.0625" y="-0.25" z="-0.21875"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="1" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="6" y="3" z="2"/>
+                <unwrap mode="1">
+                    <num0 x="2" y="58" transform="0"/>
+                    <num1 x="10" y="58" transform="0"/>
+                    <num2 x="8" y="58" transform="0"/>
+                    <num3 x="8" y="56" transform="0"/>
+                    <num4 x="0" y="58" transform="0"/>
+                    <num5 x="2" y="56" transform="0"/>
+                </unwrap>
+            </node>
+        </node>
+    </node>
+    <node id="39" name="leftarm">
+        <active type="LEFTARM"/>
+        <position x="0.3125" y="1.375" z="0"/>
+        <offset x="0.0625" y="-0.25" z="0"/>
+        <scale x="0" y="0" z="0"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="4" y="12" z="4"/>
+        <unwrap mode="1">
+            <num0 x="44" y="20" transform="0"/>
+            <num1 x="52" y="20" transform="0"/>
+            <num2 x="48" y="20" transform="0"/>
+            <num3 x="48" y="16" transform="0"/>
+            <num4 x="40" y="20" transform="0"/>
+            <num5 x="44" y="16" transform="0"/>
+        </unwrap>
+        <node id="89" name="shoulder_left">
+            <position x="0.0625" y="0.3125" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="-1" y="1" z="1"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="5" y="5" z="5"/>
+            <unwrap mode="1">
+                <num0 x="44" y="37" transform="0"/>
+                <num1 x="54" y="37" transform="0"/>
+                <num2 x="49" y="37" transform="0"/>
+                <num3 x="49" y="32" transform="0"/>
+                <num4 x="39" y="37" transform="0"/>
+                <num5 x="44" y="32" transform="0"/>
+            </unwrap>
+            <node id="90" name="fuel_left">
+                <position x="0.109375" y="0" z="0"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="-1" y="1" z="1.1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="2" y="4" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="93" y="36" transform="0"/>
+                    <num1 x="100" y="36" transform="0"/>
+                    <num2 x="95" y="36" transform="0"/>
+                    <num3 x="95" y="31" transform="0"/>
+                    <num4 x="88" y="36" transform="0"/>
+                    <num5 x="93" y="31" transform="0"/>
+                </unwrap>
+                <node id="91" name="mex1">
+                    <position x="0.015625" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="92" name="mex2">
+                    <position x="-0.234375" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="93" name="mex3">
+                    <position x="-0.109375" y="-0.140625" z="0.125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="0.819774" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="94" name="mex4">
+                    <position x="-0.109375" y="-0.140625" z="-0.125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="0.819774" y="-1" z="-0.923788"/>
+                    <orientation w="0.984808" x="0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+            </node>
+        </node>
+        <node id="95" name="hand_left">
+            <position x="0" y="-0.25" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="-0.95" y="0.95" z="0.95"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="5" y="5" z="5"/>
+            <unwrap mode="1">
+                <num0 x="44" y="50" transform="0"/>
+                <num1 x="54" y="50" transform="0"/>
+                <num2 x="49" y="50" transform="0"/>
+                <num3 x="49" y="45" transform="0"/>
+                <num4 x="39" y="50" transform="0"/>
+                <num5 x="44" y="45" transform="0"/>
+            </unwrap>
+            <node id="96" name="mex1">
+                <position x="0.125" y="0.140625" z="0"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="-1" y="1" z="0.923788"/>
+                <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                <size x="0" y="2" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="63" y="73" transform="0"/>
+                    <num1 x="68" y="73" transform="0"/>
+                    <num2 x="63" y="73" transform="0"/>
+                    <num3 x="63" y="68" transform="0"/>
+                    <num4 x="58" y="73" transform="0"/>
+                    <num5 x="63" y="68" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="97" name="mex2">
+                <position x="-0.125" y="0.140625" z="0"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="1" y="1" z="0.923788"/>
+                <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                <size x="0" y="2" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="63" y="73" transform="0"/>
+                    <num1 x="68" y="73" transform="0"/>
+                    <num2 x="63" y="73" transform="0"/>
+                    <num3 x="63" y="68" transform="0"/>
+                    <num4 x="58" y="73" transform="0"/>
+                    <num5 x="63" y="68" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="98" name="mex3">
+                <position x="0" y="0.140625" z="0.125"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="0.819774" y="1" z="0.923788"/>
+                <orientation w="0.984808" x="0.173648" y="0" z="0"/>
+                <size x="5" y="2" z="0"/>
+                <unwrap mode="1">
+                    <num0 x="68" y="73" transform="0"/>
+                    <num1 x="73" y="73" transform="0"/>
+                    <num2 x="73" y="73" transform="0"/>
+                    <num3 x="73" y="73" transform="0"/>
+                    <num4 x="68" y="73" transform="0"/>
+                    <num5 x="68" y="73" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="99" name="mex4">
+                <position x="0" y="0.140625" z="-0.125"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="0.819774" y="1" z="-0.923788"/>
+                <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                <size x="5" y="2" z="0"/>
+                <unwrap mode="1">
+                    <num0 x="68" y="73" transform="0"/>
+                    <num1 x="73" y="73" transform="0"/>
+                    <num2 x="73" y="73" transform="0"/>
+                    <num3 x="73" y="73" transform="0"/>
+                    <num4 x="68" y="73" transform="0"/>
+                    <num5 x="68" y="73" transform="0"/>
+                </unwrap>
+            </node>
+        </node>
+    </node>
+    <node id="3" name="rightarm">
+        <active type="RIGHTARM"/>
+        <position x="-0.3125" y="1.375" z="0"/>
+        <offset x="-0.0625" y="-0.25" z="0"/>
+        <scale x="0" y="0" z="0"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="4" y="12" z="4"/>
+        <unwrap mode="1">
+            <num0 x="44" y="20" transform="0"/>
+            <num1 x="52" y="20" transform="0"/>
+            <num2 x="48" y="20" transform="0"/>
+            <num3 x="48" y="16" transform="0"/>
+            <num4 x="40" y="20" transform="0"/>
+            <num5 x="44" y="16" transform="0"/>
+        </unwrap>
+        <node id="35" name="shoulder_right">
+            <position x="-0.0625" y="0.3125" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="1" y="1" z="1"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="5" y="5" z="5"/>
+            <unwrap mode="1">
+                <num0 x="44" y="37" transform="0"/>
+                <num1 x="54" y="37" transform="0"/>
+                <num2 x="49" y="37" transform="0"/>
+                <num3 x="49" y="32" transform="0"/>
+                <num4 x="39" y="37" transform="0"/>
+                <num5 x="44" y="32" transform="0"/>
+            </unwrap>
+            <node id="74" name="fuel_right">
+                <position x="-0.109375" y="0" z="0"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="1" y="1" z="1.1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="2" y="4" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="93" y="36" transform="0"/>
+                    <num1 x="100" y="36" transform="0"/>
+                    <num2 x="95" y="36" transform="0"/>
+                    <num3 x="95" y="31" transform="0"/>
+                    <num4 x="88" y="36" transform="0"/>
+                    <num5 x="93" y="31" transform="0"/>
+                </unwrap>
+                <node id="83" name="mex1">
+                    <position x="-0.015625" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="84" name="mex2">
+                    <position x="0.234375" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="85" name="mex3">
+                    <position x="0.109375" y="-0.140625" z="0.125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-0.819774" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="86" name="mex4">
+                    <position x="0.109375" y="-0.140625" z="-0.125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-0.819774" y="-1" z="-0.923788"/>
+                    <orientation w="0.984808" x="0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+            </node>
+        </node>
+        <node id="76" name="hand_right">
+            <position x="0" y="-0.25" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="0.95" y="0.95" z="0.95"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="5" y="5" z="5"/>
+            <unwrap mode="1">
+                <num0 x="44" y="50" transform="0"/>
+                <num1 x="54" y="50" transform="0"/>
+                <num2 x="49" y="50" transform="0"/>
+                <num3 x="49" y="45" transform="0"/>
+                <num4 x="39" y="50" transform="0"/>
+                <num5 x="44" y="45" transform="0"/>
+            </unwrap>
+            <node id="77" name="mex1">
+                <position x="-0.125" y="0.140625" z="0"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="1" y="1" z="0.923788"/>
+                <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                <size x="0" y="2" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="63" y="73" transform="0"/>
+                    <num1 x="68" y="73" transform="0"/>
+                    <num2 x="63" y="73" transform="0"/>
+                    <num3 x="63" y="68" transform="0"/>
+                    <num4 x="58" y="73" transform="0"/>
+                    <num5 x="63" y="68" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="79" name="mex2">
+                <position x="0.125" y="0.140625" z="0"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="-1" y="1" z="0.923788"/>
+                <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                <size x="0" y="2" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="63" y="73" transform="0"/>
+                    <num1 x="68" y="73" transform="0"/>
+                    <num2 x="63" y="73" transform="0"/>
+                    <num3 x="63" y="68" transform="0"/>
+                    <num4 x="58" y="73" transform="0"/>
+                    <num5 x="63" y="68" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="80" name="mex3">
+                <position x="0" y="0.140625" z="0.125"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="-0.819774" y="1" z="0.923788"/>
+                <orientation w="0.984808" x="0.173648" y="0" z="0"/>
+                <size x="5" y="2" z="0"/>
+                <unwrap mode="1">
+                    <num0 x="68" y="73" transform="0"/>
+                    <num1 x="73" y="73" transform="0"/>
+                    <num2 x="73" y="73" transform="0"/>
+                    <num3 x="73" y="73" transform="0"/>
+                    <num4 x="68" y="73" transform="0"/>
+                    <num5 x="68" y="73" transform="0"/>
+                </unwrap>
+            </node>
+            <node id="81" name="mex4">
+                <position x="0" y="0.140625" z="-0.125"/>
+                <offset x="0" y="0.0625" z="0"/>
+                <scale x="-0.819774" y="1" z="-0.923788"/>
+                <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                <size x="5" y="2" z="0"/>
+                <unwrap mode="1">
+                    <num0 x="68" y="73" transform="0"/>
+                    <num1 x="73" y="73" transform="0"/>
+                    <num2 x="73" y="73" transform="0"/>
+                    <num3 x="73" y="73" transform="0"/>
+                    <num4 x="68" y="73" transform="0"/>
+                    <num5 x="68" y="73" transform="0"/>
+                </unwrap>
+            </node>
+        </node>
+    </node>
+    <node id="51" name="leftleg">
+        <active type="LEFTLEG"/>
+        <position x="0.125" y="0.75" z="0"/>
+        <offset x="0" y="-0.375" z="0"/>
+        <scale x="0" y="0" z="0"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="4" y="12" z="4"/>
+        <unwrap mode="1">
+            <num0 x="4" y="20" transform="0"/>
+            <num1 x="12" y="20" transform="0"/>
+            <num2 x="8" y="20" transform="0"/>
+            <num3 x="8" y="16" transform="0"/>
+            <num4 x="0" y="20" transform="0"/>
+            <num5 x="4" y="16" transform="0"/>
+        </unwrap>
+        <node id="118" name="leftleg1">
+            <position x="0" y="0.125" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="-1.2" y="1" z="1.2"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="4" y="8" z="4"/>
+            <unwrap mode="1">
+                <num0 x="108" y="44" transform="0"/>
+                <num1 x="116" y="44" transform="0"/>
+                <num2 x="112" y="44" transform="0"/>
+                <num3 x="112" y="40" transform="0"/>
+                <num4 x="104" y="44" transform="0"/>
+                <num5 x="108" y="40" transform="0"/>
+            </unwrap>
+            <node id="119" name="leg_top_left">
+                <position x="0" y="0.125" z="0"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="-1" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="5" y="5" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="44" y="37" transform="0"/>
+                    <num1 x="54" y="37" transform="0"/>
+                    <num2 x="49" y="37" transform="0"/>
+                    <num3 x="49" y="32" transform="0"/>
+                    <num4 x="39" y="37" transform="0"/>
+                    <num5 x="44" y="32" transform="0"/>
+                </unwrap>
+                <node id="120" name="mex1">
+                    <position x="0.146875" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="121" name="mex2">
+                    <position x="-0.146875" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="122" name="mex3">
+                    <position x="0" y="-0.140625" z="0.15"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="0.819774" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="123" name="mex4">
+                    <position x="0" y="-0.140625" z="-0.15"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="0.819774" y="-1" z="-0.923788"/>
+                    <orientation w="0.984808" x="0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="154" name="rope">
+                    <position x="0.171875" y="0" z="0.125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="0.45" y="1" z="0.5"/>
+                    <orientation w="1" x="0" y="0" z="0"/>
+                    <size x="1" y="2" z="1"/>
+                    <unwrap mode="1">
+                        <num0 x="1" y="49" transform="0"/>
+                        <num1 x="3" y="49" transform="0"/>
+                        <num2 x="2" y="49" transform="0"/>
+                        <num3 x="2" y="48" transform="0"/>
+                        <num4 x="0" y="49" transform="0"/>
+                        <num5 x="1" y="48" transform="0"/>
+                    </unwrap>
+                    <node id="155" name="rope">
+                        <position x="0" y="-0.0625" z="0.015625"/>
+                        <offset x="0" y="-0.0625" z="-0.015625"/>
+                        <scale x="0.5" y="1" z="0.5"/>
+                        <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                        <size x="1" y="2" z="1"/>
+                        <unwrap mode="1">
+                            <num0 x="1" y="49" transform="0"/>
+                            <num1 x="3" y="49" transform="0"/>
+                            <num2 x="2" y="49" transform="0"/>
+                            <num3 x="2" y="48" transform="0"/>
+                            <num4 x="0" y="49" transform="0"/>
+                            <num5 x="1" y="48" transform="0"/>
+                        </unwrap>
+                        <node id="156" name="rope">
+                            <position x="0" y="-0.0625" z="0.015625"/>
+                            <offset x="0" y="-0.0625" z="-0.015625"/>
+                            <scale x="0.45" y="1" z="0.5"/>
+                            <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                            <size x="1" y="2" z="1"/>
+                            <unwrap mode="1">
+                                <num0 x="1" y="49" transform="0"/>
+                                <num1 x="3" y="49" transform="0"/>
+                                <num2 x="2" y="49" transform="0"/>
+                                <num3 x="2" y="48" transform="0"/>
+                                <num4 x="0" y="49" transform="0"/>
+                                <num5 x="1" y="48" transform="0"/>
+                            </unwrap>
+                            <node id="157" name="rope">
+                                <position x="0" y="-0.0625" z="0.015625"/>
+                                <offset x="0" y="-0.0625" z="-0.015625"/>
+                                <scale x="0.5" y="1" z="0.5"/>
+                                <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                <size x="1" y="2" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="1" y="49" transform="0"/>
+                                    <num1 x="3" y="49" transform="0"/>
+                                    <num2 x="2" y="49" transform="0"/>
+                                    <num3 x="2" y="48" transform="0"/>
+                                    <num4 x="0" y="49" transform="0"/>
+                                    <num5 x="1" y="48" transform="0"/>
+                                </unwrap>
+                                <node id="158" name="rope">
+                                    <position x="0" y="-0.0625" z="0.015625"/>
+                                    <offset x="0" y="-0.0625" z="-0.015625"/>
+                                    <scale x="0.45" y="1" z="0.5"/>
+                                    <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                    <size x="1" y="2" z="1"/>
+                                    <unwrap mode="1">
+                                        <num0 x="1" y="49" transform="0"/>
+                                        <num1 x="3" y="49" transform="0"/>
+                                        <num2 x="2" y="49" transform="0"/>
+                                        <num3 x="2" y="48" transform="0"/>
+                                        <num4 x="0" y="49" transform="0"/>
+                                        <num5 x="1" y="48" transform="0"/>
+                                    </unwrap>
+                                    <node id="159" name="rope">
+                                        <position x="0" y="-0.0625" z="0.015625"/>
+                                        <offset x="0" y="-0.0625" z="-0.015625"/>
+                                        <scale x="0.5" y="1" z="0.5"/>
+                                        <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                        <size x="1" y="2" z="1"/>
+                                        <unwrap mode="1">
+                                            <num0 x="1" y="49" transform="0"/>
+                                            <num1 x="3" y="49" transform="0"/>
+                                            <num2 x="2" y="49" transform="0"/>
+                                            <num3 x="2" y="48" transform="0"/>
+                                            <num4 x="0" y="49" transform="0"/>
+                                            <num5 x="1" y="48" transform="0"/>
+                                        </unwrap>
+                                        <node id="160" name="rope">
+                                            <position x="0" y="-0.0625" z="0.015625"/>
+                                            <offset x="0" y="-0.0625" z="-0.015625"/>
+                                            <scale x="0.45" y="1" z="0.5"/>
+                                            <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                            <size x="1" y="2" z="1"/>
+                                            <unwrap mode="1">
+                                                <num0 x="1" y="49" transform="0"/>
+                                                <num1 x="3" y="49" transform="0"/>
+                                                <num2 x="2" y="49" transform="0"/>
+                                                <num3 x="2" y="48" transform="0"/>
+                                                <num4 x="0" y="49" transform="0"/>
+                                                <num5 x="1" y="48" transform="0"/>
+                                            </unwrap>
+                                            <node id="161" name="rope">
+                                                <position x="0" y="-0.0625" z="0.015625"/>
+                                                <offset x="0" y="-0.0625" z="-0.015625"/>
+                                                <scale x="0.5" y="1" z="0.5"/>
+                                                <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                                <size x="1" y="2" z="1"/>
+                                                <unwrap mode="1">
+                                                    <num0 x="1" y="49" transform="0"/>
+                                                    <num1 x="3" y="49" transform="0"/>
+                                                    <num2 x="2" y="49" transform="0"/>
+                                                    <num3 x="2" y="48" transform="0"/>
+                                                    <num4 x="0" y="49" transform="0"/>
+                                                    <num5 x="1" y="48" transform="0"/>
+                                                </unwrap>
+                                            </node>
+                                        </node>
+                                    </node>
+                                </node>
+                            </node>
+                        </node>
+                    </node>
+                    <node id="171" name="rope">
+                        <position x="0" y="-0.0625" z="0.015625"/>
+                        <offset x="0" y="-0.0625" z="-0.015625"/>
+                        <scale x="0.5" y="1" z="0.5"/>
+                        <orientation w="0.973473" x="-0.228635" y="-0.001392" z="-0.008615"/>
+                        <size x="1" y="2" z="1"/>
+                        <unwrap mode="1">
+                            <num0 x="1" y="49" transform="0"/>
+                            <num1 x="3" y="49" transform="0"/>
+                            <num2 x="2" y="49" transform="0"/>
+                            <num3 x="2" y="48" transform="0"/>
+                            <num4 x="0" y="49" transform="0"/>
+                            <num5 x="1" y="48" transform="0"/>
+                        </unwrap>
+                        <node id="172" name="Block3">
+                            <position x="0" y="-0.0625" z="0.001204"/>
+                            <offset x="0" y="0" z="0"/>
+                            <scale x="0.75" y="0.75" z="0.75"/>
+                            <orientation w="0.965926" x="0" y="-0.258819" z="0"/>
+                            <size x="1" y="1" z="1"/>
+                            <unwrap mode="1">
+                                <num0 x="1" y="52" transform="0"/>
+                                <num1 x="3" y="52" transform="0"/>
+                                <num2 x="2" y="52" transform="0"/>
+                                <num3 x="2" y="51" transform="0"/>
+                                <num4 x="0" y="52" transform="0"/>
+                                <num5 x="1" y="51" transform="0"/>
+                            </unwrap>
+                            <node id="173" name="Block4">
+                                <position x="0.025" y="0" z="0"/>
+                                <offset x="-0.015625" y="-0.03125" z="0"/>
+                                <scale x="0.5" y="1" z="0.5"/>
+                                <orientation w="0.965926" x="0" y="0" z="-0.258819"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="1" y="54" transform="0"/>
+                                    <num1 x="3" y="54" transform="0"/>
+                                    <num2 x="2" y="54" transform="0"/>
+                                    <num3 x="2" y="53" transform="0"/>
+                                    <num4 x="0" y="54" transform="0"/>
+                                    <num5 x="1" y="53" transform="0"/>
+                                </unwrap>
+                                <node id="175" name="Block4">
+                                    <position x="-0.015625" y="-0.03125" z="0"/>
+                                    <offset x="0.015625" y="-0.03125" z="0"/>
+                                    <scale x="0.5" y="1" z="0.5"/>
+                                    <orientation w="0.965926" x="0" y="0" z="-0.258819"/>
+                                    <size x="1" y="1" z="1"/>
+                                    <unwrap mode="1">
+                                        <num0 x="1" y="54" transform="0"/>
+                                        <num1 x="3" y="54" transform="0"/>
+                                        <num2 x="2" y="54" transform="0"/>
+                                        <num3 x="2" y="53" transform="0"/>
+                                        <num4 x="0" y="54" transform="0"/>
+                                        <num5 x="1" y="53" transform="0"/>
+                                    </unwrap>
+                                </node>
+                            </node>
+                            <node id="174" name="Block4">
+                                <position x="-0.025" y="0" z="0"/>
+                                <offset x="0.015625" y="-0.03125" z="0"/>
+                                <scale x="-0.5" y="1" z="0.5"/>
+                                <orientation w="0.965926" x="0" y="0" z="0.258819"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="1" y="54" transform="0"/>
+                                    <num1 x="3" y="54" transform="0"/>
+                                    <num2 x="2" y="54" transform="0"/>
+                                    <num3 x="2" y="53" transform="0"/>
+                                    <num4 x="0" y="54" transform="0"/>
+                                    <num5 x="1" y="53" transform="0"/>
+                                </unwrap>
+                                <node id="176" name="Block4">
+                                    <position x="0.015625" y="-0.03125" z="0"/>
+                                    <offset x="-0.015625" y="-0.03125" z="0"/>
+                                    <scale x="-0.5" y="1" z="0.5"/>
+                                    <orientation w="0.965926" x="0" y="0" z="0.258819"/>
+                                    <size x="1" y="1" z="1"/>
+                                    <unwrap mode="1">
+                                        <num0 x="1" y="54" transform="0"/>
+                                        <num1 x="3" y="54" transform="0"/>
+                                        <num2 x="2" y="54" transform="0"/>
+                                        <num3 x="2" y="53" transform="0"/>
+                                        <num4 x="0" y="54" transform="0"/>
+                                        <num5 x="1" y="53" transform="0"/>
+                                    </unwrap>
+                                </node>
+                            </node>
+                            <node id="177" name="Block4">
+                                <position x="0" y="0" z="-0.015625"/>
+                                <offset x="-0.015625" y="-0.03125" z="0"/>
+                                <scale x="0.5" y="1" z="0.5"/>
+                                <orientation w="0.683013" x="0.183013" y="0.683013" z="-0.183013"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="1" y="54" transform="0"/>
+                                    <num1 x="3" y="54" transform="0"/>
+                                    <num2 x="2" y="54" transform="0"/>
+                                    <num3 x="2" y="53" transform="0"/>
+                                    <num4 x="0" y="54" transform="0"/>
+                                    <num5 x="1" y="53" transform="0"/>
+                                </unwrap>
+                                <node id="178" name="Block4">
+                                    <position x="-0.015625" y="-0.03125" z="0"/>
+                                    <offset x="0.015625" y="-0.03125" z="0"/>
+                                    <scale x="0.5" y="1" z="0.5"/>
+                                    <orientation w="0.965926" x="0" y="0" z="-0.258819"/>
+                                    <size x="1" y="1" z="1"/>
+                                    <unwrap mode="1">
+                                        <num0 x="1" y="54" transform="0"/>
+                                        <num1 x="3" y="54" transform="0"/>
+                                        <num2 x="2" y="54" transform="0"/>
+                                        <num3 x="2" y="53" transform="0"/>
+                                        <num4 x="0" y="54" transform="0"/>
+                                        <num5 x="1" y="53" transform="0"/>
+                                    </unwrap>
+                                </node>
+                            </node>
+                            <node id="180" name="Block4">
+                                <position x="0" y="0" z="0.025"/>
+                                <offset x="-0.015625" y="-0.03125" z="0"/>
+                                <scale x="0.5" y="1" z="0.5"/>
+                                <orientation w="0.683013" x="-0.183013" y="-0.683013" z="-0.183013"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="1" y="54" transform="0"/>
+                                    <num1 x="3" y="54" transform="0"/>
+                                    <num2 x="2" y="54" transform="0"/>
+                                    <num3 x="2" y="53" transform="0"/>
+                                    <num4 x="0" y="54" transform="0"/>
+                                    <num5 x="1" y="53" transform="0"/>
+                                </unwrap>
+                                <node id="181" name="Block4">
+                                    <position x="-0.015625" y="-0.03125" z="0"/>
+                                    <offset x="0.015625" y="-0.03125" z="0"/>
+                                    <scale x="0.5" y="1" z="0.5"/>
+                                    <orientation w="0.965926" x="0" y="0" z="-0.258819"/>
+                                    <size x="1" y="1" z="1"/>
+                                    <unwrap mode="1">
+                                        <num0 x="1" y="54" transform="0"/>
+                                        <num1 x="3" y="54" transform="0"/>
+                                        <num2 x="2" y="54" transform="0"/>
+                                        <num3 x="2" y="53" transform="0"/>
+                                        <num4 x="0" y="54" transform="0"/>
+                                        <num5 x="1" y="53" transform="0"/>
+                                    </unwrap>
+                                </node>
+                            </node>
+                        </node>
+                    </node>
+                </node>
+                <node id="163" name="rope">
+                    <position x="0.171875" y="0.078125" z="-0.078125"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="0.45" y="1" z="0.5"/>
+                    <orientation w="0.788574" x="-0.607914" y="-0.056594" z="-0.073413"/>
+                    <size x="1" y="2" z="1"/>
+                    <unwrap mode="1">
+                        <num0 x="1" y="49" transform="0"/>
+                        <num1 x="3" y="49" transform="0"/>
+                        <num2 x="2" y="49" transform="0"/>
+                        <num3 x="2" y="48" transform="0"/>
+                        <num4 x="0" y="49" transform="0"/>
+                        <num5 x="1" y="48" transform="0"/>
+                    </unwrap>
+                    <node id="164" name="rope">
+                        <position x="0" y="-0.0625" z="0.015625"/>
+                        <offset x="0" y="-0.0625" z="-0.015625"/>
+                        <scale x="0.5" y="1" z="0.5"/>
+                        <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                        <size x="1" y="2" z="1"/>
+                        <unwrap mode="1">
+                            <num0 x="1" y="49" transform="0"/>
+                            <num1 x="3" y="49" transform="0"/>
+                            <num2 x="2" y="49" transform="0"/>
+                            <num3 x="2" y="48" transform="0"/>
+                            <num4 x="0" y="49" transform="0"/>
+                            <num5 x="1" y="48" transform="0"/>
+                        </unwrap>
+                        <node id="165" name="rope">
+                            <position x="0" y="-0.0625" z="0.015625"/>
+                            <offset x="0" y="-0.0625" z="-0.015625"/>
+                            <scale x="0.45" y="1" z="0.5"/>
+                            <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                            <size x="1" y="2" z="1"/>
+                            <unwrap mode="1">
+                                <num0 x="1" y="49" transform="0"/>
+                                <num1 x="3" y="49" transform="0"/>
+                                <num2 x="2" y="49" transform="0"/>
+                                <num3 x="2" y="48" transform="0"/>
+                                <num4 x="0" y="49" transform="0"/>
+                                <num5 x="1" y="48" transform="0"/>
+                            </unwrap>
+                            <node id="166" name="rope">
+                                <position x="0" y="-0.0625" z="0.015625"/>
+                                <offset x="0" y="-0.0625" z="-0.015625"/>
+                                <scale x="0.5" y="1" z="0.5"/>
+                                <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                <size x="1" y="2" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="1" y="49" transform="0"/>
+                                    <num1 x="3" y="49" transform="0"/>
+                                    <num2 x="2" y="49" transform="0"/>
+                                    <num3 x="2" y="48" transform="0"/>
+                                    <num4 x="0" y="49" transform="0"/>
+                                    <num5 x="1" y="48" transform="0"/>
+                                </unwrap>
+                                <node id="167" name="rope">
+                                    <position x="0" y="-0.0625" z="0.015625"/>
+                                    <offset x="0" y="-0.0625" z="-0.015625"/>
+                                    <scale x="0.45" y="1" z="0.5"/>
+                                    <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                    <size x="1" y="2" z="1"/>
+                                    <unwrap mode="1">
+                                        <num0 x="1" y="49" transform="0"/>
+                                        <num1 x="3" y="49" transform="0"/>
+                                        <num2 x="2" y="49" transform="0"/>
+                                        <num3 x="2" y="48" transform="0"/>
+                                        <num4 x="0" y="49" transform="0"/>
+                                        <num5 x="1" y="48" transform="0"/>
+                                    </unwrap>
+                                    <node id="168" name="rope">
+                                        <position x="0" y="-0.0625" z="0.015625"/>
+                                        <offset x="0" y="-0.0625" z="-0.015625"/>
+                                        <scale x="0.5" y="1" z="0.5"/>
+                                        <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                        <size x="1" y="2" z="1"/>
+                                        <unwrap mode="1">
+                                            <num0 x="1" y="49" transform="0"/>
+                                            <num1 x="3" y="49" transform="0"/>
+                                            <num2 x="2" y="49" transform="0"/>
+                                            <num3 x="2" y="48" transform="0"/>
+                                            <num4 x="0" y="49" transform="0"/>
+                                            <num5 x="1" y="48" transform="0"/>
+                                        </unwrap>
+                                        <node id="169" name="rope">
+                                            <position x="0" y="-0.0625" z="0.015625"/>
+                                            <offset x="0" y="-0.0625" z="-0.015625"/>
+                                            <scale x="0.45" y="1" z="0.5"/>
+                                            <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                            <size x="1" y="2" z="1"/>
+                                            <unwrap mode="1">
+                                                <num0 x="1" y="49" transform="0"/>
+                                                <num1 x="3" y="49" transform="0"/>
+                                                <num2 x="2" y="49" transform="0"/>
+                                                <num3 x="2" y="48" transform="0"/>
+                                                <num4 x="0" y="49" transform="0"/>
+                                                <num5 x="1" y="48" transform="0"/>
+                                            </unwrap>
+                                            <node id="170" name="rope">
+                                                <position x="0" y="-0.0625" z="0.015625"/>
+                                                <offset x="0" y="-0.0625" z="-0.015625"/>
+                                                <scale x="0.5" y="1" z="0.5"/>
+                                                <orientation w="0.92388" x="0.382684" y="0" z="0"/>
+                                                <size x="1" y="2" z="1"/>
+                                                <unwrap mode="1">
+                                                    <num0 x="1" y="49" transform="0"/>
+                                                    <num1 x="3" y="49" transform="0"/>
+                                                    <num2 x="2" y="49" transform="0"/>
+                                                    <num3 x="2" y="48" transform="0"/>
+                                                    <num4 x="0" y="49" transform="0"/>
+                                                    <num5 x="1" y="48" transform="0"/>
+                                                </unwrap>
+                                            </node>
+                                        </node>
+                                    </node>
+                                </node>
+                            </node>
+                        </node>
+                    </node>
+                </node>
+            </node>
+        </node>
+    </node>
+    <node id="5" name="rightleg">
+        <active type="RIGHTLEG"/>
+        <position x="-0.125" y="0.75" z="0"/>
+        <offset x="0" y="-0.375" z="0"/>
+        <scale x="0" y="0" z="0"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="4" y="12" z="4"/>
+        <unwrap mode="1">
+            <num0 x="4" y="20" transform="0"/>
+            <num1 x="12" y="20" transform="0"/>
+            <num2 x="8" y="20" transform="0"/>
+            <num3 x="8" y="16" transform="0"/>
+            <num4 x="0" y="20" transform="0"/>
+            <num5 x="4" y="16" transform="0"/>
+        </unwrap>
+        <node id="44" name="rightleg1">
+            <position x="0" y="0.125" z="0"/>
+            <offset x="0" y="0" z="0"/>
+            <scale x="1.2" y="1" z="1.2"/>
+            <orientation w="1" x="0" y="0" z="0"/>
+            <size x="4" y="8" z="4"/>
+            <unwrap mode="1">
+                <num0 x="108" y="44" transform="0"/>
+                <num1 x="116" y="44" transform="0"/>
+                <num2 x="112" y="44" transform="0"/>
+                <num3 x="112" y="40" transform="0"/>
+                <num4 x="104" y="44" transform="0"/>
+                <num5 x="108" y="40" transform="0"/>
+            </unwrap>
+            <node id="101" name="leg_top_right">
+                <position x="0" y="0.125" z="0"/>
+                <offset x="0" y="0" z="0"/>
+                <scale x="1" y="1" z="1"/>
+                <orientation w="1" x="0" y="0" z="0"/>
+                <size x="5" y="5" z="5"/>
+                <unwrap mode="1">
+                    <num0 x="44" y="37" transform="0"/>
+                    <num1 x="54" y="37" transform="0"/>
+                    <num2 x="49" y="37" transform="0"/>
+                    <num3 x="49" y="32" transform="0"/>
+                    <num4 x="39" y="37" transform="0"/>
+                    <num5 x="44" y="32" transform="0"/>
+                </unwrap>
+                <node id="103" name="mex1">
+                    <position x="-0.146875" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="104" name="mex2">
+                    <position x="0.146875" y="-0.140625" z="0"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-1" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="0" y="0" z="-0.173648"/>
+                    <size x="0" y="2" z="5"/>
+                    <unwrap mode="1">
+                        <num0 x="63" y="73" transform="0"/>
+                        <num1 x="68" y="73" transform="0"/>
+                        <num2 x="63" y="73" transform="0"/>
+                        <num3 x="63" y="68" transform="0"/>
+                        <num4 x="58" y="73" transform="0"/>
+                        <num5 x="63" y="68" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="105" name="mex3">
+                    <position x="0" y="-0.140625" z="0.15"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-0.819774" y="-1" z="0.923788"/>
+                    <orientation w="0.984808" x="-0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="106" name="mex4">
+                    <position x="0" y="-0.140625" z="-0.15"/>
+                    <offset x="0" y="-0.0625" z="0"/>
+                    <scale x="-0.819774" y="-1" z="-0.923788"/>
+                    <orientation w="0.984808" x="0.173648" y="0" z="0"/>
+                    <size x="5" y="2" z="0"/>
+                    <unwrap mode="1">
+                        <num0 x="68" y="73" transform="0"/>
+                        <num1 x="73" y="73" transform="0"/>
+                        <num2 x="73" y="73" transform="0"/>
+                        <num3 x="73" y="73" transform="0"/>
+                        <num4 x="68" y="73" transform="0"/>
+                        <num5 x="68" y="73" transform="0"/>
+                    </unwrap>
+                </node>
+                <node id="125" name="ice_sikle">
+                    <position x="-0.171875" y="0.0625" z="0"/>
+                    <offset x="0" y="0" z="0"/>
+                    <scale x="0.5" y="0.5" z="0.5"/>
+                    <orientation w="0.382684" x="-0.92388" y="0" z="0"/>
+                    <size x="1" y="5" z="1"/>
+                    <unwrap mode="1">
+                        <num0 x="1" y="33" transform="0"/>
+                        <num1 x="3" y="33" transform="0"/>
+                        <num2 x="2" y="33" transform="0"/>
+                        <num3 x="2" y="32" transform="0"/>
+                        <num4 x="0" y="33" transform="0"/>
+                        <num5 x="1" y="32" transform="0"/>
+                    </unwrap>
+                    <node id="132" name="ice_sikle">
+                        <position x="0" y="0.28125" z="0"/>
+                        <offset x="0" y="0" z="0"/>
+                        <scale x="0.5" y="0.55" z="0.5"/>
+                        <orientation w="1" x="0" y="0" z="0"/>
+                        <size x="1" y="2" z="1"/>
+                        <unwrap mode="1">
+                            <num0 x="9" y="33" transform="0"/>
+                            <num1 x="11" y="33" transform="0"/>
+                            <num2 x="10" y="33" transform="0"/>
+                            <num3 x="10" y="32" transform="0"/>
+                            <num4 x="8" y="33" transform="0"/>
+                            <num5 x="9" y="32" transform="0"/>
+                        </unwrap>
+                        <node id="135" name="Block2">
+                            <position x="0" y="0.078125" z="-0.125"/>
+                            <offset x="0" y="0" z="0"/>
+                            <scale x="0.25" y="0.5" z="0.5"/>
+                            <orientation w="1" x="0" y="0" z="0"/>
+                            <size x="1" y="1" z="3"/>
+                            <unwrap mode="1">
+                                <num0 x="31" y="56" transform="0"/>
+                                <num1 x="35" y="56" transform="0"/>
+                                <num2 x="32" y="56" transform="0"/>
+                                <num3 x="32" y="53" transform="0"/>
+                                <num4 x="28" y="56" transform="0"/>
+                                <num5 x="31" y="53" transform="0"/>
+                            </unwrap>
+                            <node id="136" name="Block2">
+                                <position x="0" y="-0.03125" z="-0.0625"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="29" y="49" transform="0"/>
+                                    <num1 x="31" y="49" transform="0"/>
+                                    <num2 x="30" y="49" transform="0"/>
+                                    <num3 x="30" y="48" transform="0"/>
+                                    <num4 x="28" y="49" transform="0"/>
+                                    <num5 x="29" y="48" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="137" name="Block2">
+                                <position x="0" y="-0.0625" z="-0.03125"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="25" y="46" transform="0"/>
+                                    <num1 x="27" y="46" transform="0"/>
+                                    <num2 x="26" y="46" transform="0"/>
+                                    <num3 x="26" y="45" transform="0"/>
+                                    <num4 x="24" y="46" transform="0"/>
+                                    <num5 x="25" y="45" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="138" name="Block2">
+                                <position x="0" y="-0.03125" z="0"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="29" y="46" transform="0"/>
+                                    <num1 x="31" y="46" transform="0"/>
+                                    <num2 x="30" y="46" transform="0"/>
+                                    <num3 x="30" y="45" transform="0"/>
+                                    <num4 x="28" y="46" transform="0"/>
+                                    <num5 x="29" y="45" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="139" name="Block2">
+                                <position x="0" y="-0.03125" z="0.0625"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="26" y="51" transform="0"/>
+                                    <num1 x="28" y="51" transform="0"/>
+                                    <num2 x="27" y="51" transform="0"/>
+                                    <num3 x="27" y="50" transform="0"/>
+                                    <num4 x="25" y="51" transform="0"/>
+                                    <num5 x="26" y="50" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="140" name="Block2">
+                                <position x="0" y="-0.0625" z="0.125"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="3"/>
+                                <unwrap mode="1">
+                                    <num0 x="30" y="60" transform="0"/>
+                                    <num1 x="34" y="60" transform="0"/>
+                                    <num2 x="31" y="60" transform="0"/>
+                                    <num3 x="31" y="57" transform="0"/>
+                                    <num4 x="27" y="60" transform="0"/>
+                                    <num5 x="30" y="57" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="142" name="Block2">
+                                <position x="0" y="0" z="0.203125"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="4"/>
+                                <unwrap mode="1">
+                                    <num0 x="21" y="59" transform="0"/>
+                                    <num1 x="26" y="59" transform="0"/>
+                                    <num2 x="22" y="59" transform="0"/>
+                                    <num3 x="22" y="55" transform="0"/>
+                                    <num4 x="17" y="59" transform="0"/>
+                                    <num5 x="21" y="55" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="143" name="Block2">
+                                <position x="0" y="-0.03125" z="0.25"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="5"/>
+                                <unwrap mode="1">
+                                    <num0 x="21" y="54" transform="0"/>
+                                    <num1 x="27" y="54" transform="0"/>
+                                    <num2 x="22" y="54" transform="0"/>
+                                    <num3 x="22" y="49" transform="0"/>
+                                    <num4 x="16" y="54" transform="0"/>
+                                    <num5 x="21" y="49" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="144" name="Block2">
+                                <position x="0" y="-0.0625" z="0.328125"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="4"/>
+                                <unwrap mode="1">
+                                    <num0 x="20" y="48" transform="0"/>
+                                    <num1 x="25" y="48" transform="0"/>
+                                    <num2 x="21" y="48" transform="0"/>
+                                    <num3 x="21" y="44" transform="0"/>
+                                    <num4 x="16" y="48" transform="0"/>
+                                    <num5 x="20" y="44" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="145" name="Block2">
+                                <position x="0" y="-0.09375" z="0.40625"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="17" y="45" transform="0"/>
+                                    <num1 x="19" y="45" transform="0"/>
+                                    <num2 x="18" y="45" transform="0"/>
+                                    <num3 x="18" y="44" transform="0"/>
+                                    <num4 x="16" y="45" transform="0"/>
+                                    <num5 x="17" y="44" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="146" name="Block2">
+                                <position x="0" y="0.03125" z="0.09375"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="5"/>
+                                <unwrap mode="1">
+                                    <num0 x="21" y="65" transform="0"/>
+                                    <num1 x="27" y="65" transform="0"/>
+                                    <num2 x="22" y="65" transform="0"/>
+                                    <num3 x="22" y="60" transform="0"/>
+                                    <num4 x="16" y="65" transform="0"/>
+                                    <num5 x="21" y="60" transform="0"/>
+                                </unwrap>
+                            </node>
+                            <node id="147" name="Block2">
+                                <position x="0" y="0" z="0.09375"/>
+                                <offset x="0" y="0" z="0"/>
+                                <scale x="0.25" y="0.5" z="0.5"/>
+                                <orientation w="1" x="0" y="0" z="0"/>
+                                <size x="1" y="1" z="1"/>
+                                <unwrap mode="1">
+                                    <num0 x="24" y="56" transform="0"/>
+                                    <num1 x="26" y="56" transform="0"/>
+                                    <num2 x="25" y="56" transform="0"/>
+                                    <num3 x="25" y="55" transform="0"/>
+                                    <num4 x="23" y="56" transform="0"/>
+                                    <num5 x="24" y="55" transform="0"/>
+                                </unwrap>
+                            </node>
+                        </node>
+                        <node id="128" name="Block">
+                            <position x="0" y="-0.234375" z="0.015625"/>
+                            <offset x="0" y="0.125" z="-0.015625"/>
+                            <scale x="0.375" y="0.5" z="0.375"/>
+                            <orientation w="1" x="0" y="0" z="0"/>
+                            <size x="1" y="5" z="1"/>
+                            <unwrap mode="1">
+                                <num0 x="5" y="33" transform="0"/>
+                                <num1 x="7" y="33" transform="0"/>
+                                <num2 x="6" y="33" transform="0"/>
+                                <num3 x="6" y="32" transform="0"/>
+                                <num4 x="4" y="33" transform="0"/>
+                                <num5 x="5" y="32" transform="0"/>
+                            </unwrap>
+                        </node>
+                        <node id="148" name="Block1">
+                            <position x="0" y="-0.203125" z="0"/>
+                            <offset x="0" y="0" z="0"/>
+                            <scale x="0.675" y="0.675" z="0.675"/>
+                            <orientation w="1" x="0" y="0" z="0"/>
+                            <size x="1" y="1" z="1"/>
+                            <unwrap mode="1">
+                                <num0 x="1" y="39" transform="0"/>
+                                <num1 x="3" y="39" transform="0"/>
+                                <num2 x="2" y="39" transform="0"/>
+                                <num3 x="2" y="38" transform="0"/>
+                                <num4 x="0" y="39" transform="0"/>
+                                <num5 x="1" y="38" transform="0"/>
+                            </unwrap>
+                        </node>
+                    </node>
+                    <node id="149" name="Block1">
+                        <position x="0" y="-0.078125" z="0"/>
+                        <offset x="0" y="0" z="0"/>
+                        <scale x="0.675" y="0.675" z="0.675"/>
+                        <orientation w="1" x="0" y="0" z="0"/>
+                        <size x="1" y="1" z="1"/>
+                        <unwrap mode="1">
+                            <num0 x="1" y="39" transform="0"/>
+                            <num1 x="3" y="39" transform="0"/>
+                            <num2 x="2" y="39" transform="0"/>
+                            <num3 x="2" y="38" transform="0"/>
+                            <num4 x="0" y="39" transform="0"/>
+                            <num5 x="1" y="38" transform="0"/>
+                        </unwrap>
+                    </node>
+                </node>
+            </node>
+        </node>
+    </node>
+    <node id="48" name="boot_right">
+        <active type="RIGHTBOOT"/>
+        <position x="-0.125" y="0.125" z="0"/>
+        <offset x="0" y="0" z="0"/>
+        <scale x="1.1" y="1.1" z="1.1"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="5" y="4" z="5"/>
+        <unwrap mode="1">
+            <num0 x="16" y="37" transform="0"/>
+            <num1 x="26" y="37" transform="0"/>
+            <num2 x="21" y="37" transform="0"/>
+            <num3 x="21" y="32" transform="0"/>
+            <num4 x="11" y="37" transform="0"/>
+            <num5 x="16" y="32" transform="0"/>
+        </unwrap>
+    </node>
+    <node id="124" name="boot_left">
+        <active type="LEFTBOOT"/>
+        <position x="0.125" y="0.125" z="0"/>
+        <offset x="0" y="0" z="0"/>
+        <scale x="-1.1" y="1.1" z="1.1"/>
+        <orientation w="1" x="0" y="0" z="0"/>
+        <size x="5" y="4" z="5"/>
+        <unwrap mode="1">
+            <num0 x="16" y="37" transform="0"/>
+            <num1 x="26" y="37" transform="0"/>
+            <num2 x="21" y="37" transform="0"/>
+            <num3 x="21" y="32" transform="0"/>
+            <num4 x="11" y="37" transform="0"/>
+            <num5 x="16" y="32" transform="0"/>
+        </unwrap>
+    </node>
+    <animations count="0"/>
+</model>
